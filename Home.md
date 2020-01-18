@@ -1,0 +1,56 @@
+# Welcome to the Ex3_OOP wiki!
+
+## This is a joint project in the framework of computer science studies.
+
+The goal of the project is to create a game.
+
+The game main idea is to move robots on the graph to collect fruits.
+
+The game offers 24 levels. each level is a different graph, different number of robots and fruits .
+
+The game can be automatic, meaning the user chooses the level number and the robots move because of algorithm.
+
+the game can be manual, meaning the user chooses the level number and the robots first loction and moves them by his choise using te mouse.
+On each fruit written his score.
+
+On the top left corner shows the score and the remaining time to play.
+
+### Here are some pictures:
+![](https://i.imgur.com/skGhaMk.png)
+![](https://i.imgur.com/tps8RuP.png)
+![](https://i.imgur.com/ycF2f52.png)
+![](https://i.imgur.com/QIez7oo.png)
+
+
+The graph based on the project [https://github.com/Sarah-han/ex2](https://github.com/Sarah-han/ex2)
+
+The game include a server given to us by the professor teaching the course.
+
+### The API for the interface game service given to us is:
+![](https://i.imgur.com/r2j8obV.png)
+While cloning the project the service will be included.
+
+### Package gameClient:
+### includes the following class:
+* MyGameGUI
+* SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
+
+### Package GameElements:
+### includes the following class:
+* Fruit. Implementation of interface fruit_data.
+* Robot. Implementation of interface robot_data.
+* Game_algo. Implementation of interface auto_game.
+
+
+### The project contains 2 JUnit for the class DGraph and class Graph_algo.
+
+### utils used are:
+
+ Point 3D, Range, StdDraw
+
+
+for more info of the classes and there implmntation you can look on eche class separately.
+
+Hope you enjoy and find benefit in the project. 
+
+Niv and Sarah.
