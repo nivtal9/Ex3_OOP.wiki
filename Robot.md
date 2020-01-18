@@ -1,21 +1,21 @@
 ## Belong to package GameElemnts.
 
- ###  This class represents the set of operations applicable on a fruit used in the game.
+ ###  This class represents the set of operations applicable on a robot used in the game.Implements robot_data.
 
 ### private data types of the class are:
- * String[] fruit_arr.
+ * String[] robot_arr.
 
 ### function:
-*  public Fruit (List<String> lst, int i) ~>A simple constructor.i- the fruit location in the list the.lst- list of string representing the fruit data.
-* public int getValue() ~>Return the value (score) associated with this fruit.
-* public int getType() ~>Return the type associated with this fruit.
-  if it -1 the fruit located on edge which id src bigger then id dest.
-  if it 1 the fruit located on edge which id src smaller then id dest.
- * public Point3D getLocation() ~>Return the location (of applicable) of this fruit.
+* public Robot(List<String> lst, int id) ~>A simple constructor.id-the specific String that Listed in the id place of lst.lst-game.getRobots() List of Strings.
+* public int getValue() ~>Return the value (score) of this Robot.
+* public int getDest() ~>Return the remark node id associated with this Robot Dest.if the user wont set a Dest, Default is -1.
+ * public int getSrc() ~>Return the node id associated with this Robot Src.
+* public int getId() ~>Return the Id of this Robot.
+* public Point3D getLocation() ~>Return the remark (meta data) associated with this Robot Location.
 
 ### Icon: 
 
-![](https://i.imgur.com/TXy196D.png)
+![](https://i.imgur.com/4s3bHug.png)
 
 
 
