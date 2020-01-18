@@ -1,6 +1,6 @@
 ## Belong to package GameElemnts.
 
- ###  This class represents the set of operations applicable on a fruit used in the game.
+ ###  This class represents the set of operations applicable on a fruit used in the game.Implements fruit_data.
 
 ### private data types of the class are:
  * String[] fruit_arr.
