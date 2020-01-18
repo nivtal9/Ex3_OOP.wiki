@@ -32,14 +32,14 @@ While cloning the project the service will be included.
 
 ### Package gameClient:
 ### includes the following class:
-* MyGameGUI
+* [MyGameGUI](https://github.com/nivtal9/Ex3_OOP/wiki/MyGameGUI)
 * SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
 
 ### Package GameElements:
 ### includes the following class:
-* Fruit. Implementation of interface fruit_data.
-* Robot. Implementation of interface robot_data.
-* Game_algo. Implementation of interface auto_game.
+* [Fruit](https://github.com/nivtal9/Ex3_OOP/wiki/Fruit). Implementation of interface fruit_data.
+* [Robot](https://github.com/nivtal9/Ex3_OOP/wiki/Robot). Implementation of interface robot_data.
+* [Game_Algo](https://github.com/nivtal9/Ex3_OOP/wiki/Game_Algo). Implementation of interface auto_game.
 
 
 ### The project contains 2 JUnit for the class DGraph and class Graph_algo.
