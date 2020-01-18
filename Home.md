@@ -42,7 +42,7 @@ While cloning the project the service will be included.
 * [Game_Algo](https://github.com/nivtal9/Ex3_OOP/wiki/Game_Algo). Implementation of interface auto_game.
 
 
-### The project contains 2 JUnit for the class DGraph and class Graph_algo.
+### The project contains 3 JUnit for the class DGraph and class Graph_algo.
 
 ### utils used are:
 
