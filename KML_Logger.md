@@ -1,0 +1,25 @@
+## Belong to package GameElemnts.
+
+ ###  this class responsible to create 24 kml files. The file can be loaded to google earth and view the game course in a specific level. The kml relevant only for auto game.
+
+### private data types of the class are:
+* int level
+* StringBuffer str : the string will be written there.
+
+### function:
+* KML_Logger(int level) ~>simple constructor.
+* private void KML_Play() ~> This function initialize the working platform. Attribute icon to node. Attribute icon to robot. Attribute icon to fruit. The icon for fruit associated to type -1 (purple) will be different from fruit associated to type 1 (red).
+* void Place_Mark(String id, String location) ~>This function is used in "paint". After painting each element the function enters the kml the location of each element.
+* void KML_Stop() ~>Mark the kml the end of the script.
+* private void SaveFile() ~>Save the kml string to a file.
+
+### Pictures of google earth:
+
+ ![](https://i.imgur.com/Eg0CUPx.png)
+![](https://i.imgur.com/Ousdm8w.png)
+![](https://i.imgur.com/YN0GA4P.png)
+![](https://i.imgur.com/oIE2r33.jpg)
+![](https://i.imgur.com/ZgEQMsy.jpg)
+
+
+
