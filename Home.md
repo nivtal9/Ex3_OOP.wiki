@@ -13,13 +13,15 @@ The game can be automatic, meaning the user chooses the level number and the rob
 the game can be manual, meaning the user chooses the level number and the robots first loction and moves them by his choise using te mouse.
 On each fruit written his score.
 
-On the top left corner shows the score and the remaining time to play.
+On the top rigth corner shows the score, the remaining time to play and the level played.
+
+on the lower corner shows the robots id, value, src, dest and speed.
 
 ### Here are some pictures:
 ![](https://i.imgur.com/skGhaMk.png)
 ![](https://i.imgur.com/tps8RuP.png)
 ![](https://i.imgur.com/ycF2f52.png)
-![](https://i.imgur.com/QIez7oo.png)
+![](https://i.imgur.com/x2NsaY5.png)
 
 
 The graph based on the project [https://github.com/Sarah-han/ex2](https://github.com/Sarah-han/ex2)
@@ -33,7 +35,7 @@ While cloning the project the service will be included.
 ### Package gameClient:
 ### includes the following class:
 * [MyGameGUI](https://github.com/nivtal9/Ex3_OOP/wiki/MyGameGUI)
-* [KML_Logger]
+* [KML_Logger](https://github.com/nivtal9/Ex3_OOP/wiki/KML_Logger)
 * SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
 
 ### Package GameElements:
