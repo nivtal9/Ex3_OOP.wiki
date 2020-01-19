@@ -12,6 +12,8 @@
  * public int getSrc() ~>Return the node id associated with this Robot Src.
 * public int getId() ~>Return the Id of this Robot.
 * public Point3D getLocation() ~>Return the remark (meta data) associated with this Robot Location.
+* public Robot(String s) ~>Constructor *JUST* to get game info, the method that use that constructor is TotalScore(). s : game.toString()
+* public int TotalScore() ~>This Method returns the TotalScore at the end of the game.
 
 ### Icon: 
 
