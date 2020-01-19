@@ -8,7 +8,10 @@
 
 ### function:
 * KML_Logger(int level) ~>simple constructor.
-* private void KML_Play() ~> This function initialize the working platform. Attribute icon to node. Attribute icon to robot. Attribute icon to fruit. The icon for fruit associated to type -1 (purple) will be different from fruit associated to type 1 (red).
+* private void KML_Start() ~> This function initialize the working platform and calling to KML_node.
+* private void KML_node() ~> This function initialize the Attribute icon to node and calling to KML_Fruit.
+* private void KML_Fruit() ~> This function initialize the Attribute icon to fruit. The icon for fruit associated to type -1 (purple) will be different from fruit associated to type 1 (red). also calls to KML_Robot.
+* private void KML_Robot() ~> This function initialize the Attribute icon to robot.
 * void Place_Mark(String id, String location) ~>This function is used in "paint". After painting each element the function enters the kml the location of each element.
 * void KML_Stop() ~>Mark the kml the end of the script.
 * private void SaveFile() ~>Save the kml string to a file.
