@@ -33,6 +33,7 @@ While cloning the project the service will be included.
 ### Package gameClient:
 ### includes the following class:
 * [MyGameGUI](https://github.com/nivtal9/Ex3_OOP/wiki/MyGameGUI)
+* [KML_Logger]
 * SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
 
 ### Package GameElements:
