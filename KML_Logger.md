@@ -17,7 +17,7 @@
 * private void SaveFile() ~>Save the kml string to a file.
 
 ### Pictures of google earth:
-![](https://i.imgur.com/w4hWeUP.png(
+![](https://i.imgur.com/w4hWeUP.png)
 ![](https://i.imgur.com/Eg0CUPx.png)
 ![](https://i.imgur.com/Ousdm8w.png)
 ![](https://i.imgur.com/YN0GA4P.png)
