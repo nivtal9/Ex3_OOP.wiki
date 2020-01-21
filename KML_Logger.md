@@ -25,8 +25,8 @@
 
 ![](https://i.imgur.com/YN0GA4P.png)- represents a Robot
 
-![](https://i.imgur.com/oIE2r33.jpg)
-![](https://i.imgur.com/ZgEQMsy.jpg)
+![](https://i.imgur.com/LubvDTq.jpg)
+![](https://i.imgur.com/1zoXbuX.jpg)
 
 
 
