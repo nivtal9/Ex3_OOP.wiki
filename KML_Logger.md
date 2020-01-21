@@ -19,11 +19,11 @@
 ### Pictures of google earth:
 ![](https://i.imgur.com/w4hWeUP.png) - represents a Node
 
-![](https://i.imgur.com/Eg0CUPx.png) 
+![](https://i.imgur.com/Eg0CUPx.png) - represents a Fruit_1
 
-![](https://i.imgur.com/Ousdm8w.png)
+![](https://i.imgur.com/Ousdm8w.png) - represents a Fruit_-1
 
-![](https://i.imgur.com/YN0GA4P.png)
+![](https://i.imgur.com/YN0GA4P.png)- represents a Robot
 
 ![](https://i.imgur.com/oIE2r33.jpg)
 ![](https://i.imgur.com/ZgEQMsy.jpg)
