@@ -34,6 +34,7 @@ While cloning the project the service will be included.
 
 ### Package gameClient:
 ### includes the following class:
+* [DB_Reader](https://github.com/nivtal9/Ex3_OOP/wiki/BD_Reader).Implementation of interface data_base_reader.
 * [MyGameGUI](https://github.com/nivtal9/Ex3_OOP/wiki/MyGameGUI)
 * [KML_Logger](https://github.com/nivtal9/Ex3_OOP/wiki/KML_Logger)
 * SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
