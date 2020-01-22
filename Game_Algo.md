@@ -1,6 +1,6 @@
 ## Belong to package GameElemnts.
 
-### This class contain number of algorithms used in automatic mode. Implements auto_game.
+### This class contain number of algorithms used in automatic mode. Implements game_algorithms.
 
 ### private data types of the class are:
 * static final double EPSILON = 0.0000001;
