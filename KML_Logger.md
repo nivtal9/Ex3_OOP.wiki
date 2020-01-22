@@ -19,14 +19,15 @@
 ### Pictures of google earth:
 ![](https://i.imgur.com/w4hWeUP.png) - represents a Node
 
-![](https://i.imgur.com/Eg0CUPx.png) - represents a Fruit_1
+![](https://i.imgur.com/Eg0CUPx.png) - represents a Fruit with key 1
 
-![](https://i.imgur.com/Ousdm8w.png) - represents a Fruit_-1
+![](https://i.imgur.com/Ousdm8w.png) - represents a Fruit with key -1
 
 ![](https://i.imgur.com/YN0GA4P.png)- represents a Robot
 
-![](https://i.imgur.com/LubvDTq.jpg)
-![](https://i.imgur.com/1zoXbuX.jpg)
+![](https://i.imgur.com/qNU1QtZ.jpg)
+![](https://i.imgur.com/WgjqLWQ.jpg)
+
 
 
 
