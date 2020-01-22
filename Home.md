@@ -42,7 +42,7 @@ While cloning the project the service will be included.
 ### includes the following class:
 * [Fruit](https://github.com/nivtal9/Ex3_OOP/wiki/Fruit). Implementation of interface fruit_data.
 * [Robot](https://github.com/nivtal9/Ex3_OOP/wiki/Robot). Implementation of interface robot_data.
-* [Game_Algo](https://github.com/nivtal9/Ex3_OOP/wiki/Game_Algo). Implementation of interface auto_game.
+* [Game_Algo](https://github.com/nivtal9/Ex3_OOP/wiki/Game_Algo). Implementation of interface game_algorithms.
 
 
 ### The project contains 3 JUnit for the class DGraph and class Graph_algo.
