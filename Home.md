@@ -6,9 +6,9 @@ The goal of the project is to create a game.
 
 The game main idea is to move robots on the graph to collect fruits.
 
-The game offers 24 levels. each level is a different graph, different number of robots and fruits .
+The game offers 0-23 levels. each level is a different game; different number of robots and fruits .
 
-The game can be automatic, meaning the user chooses the level number and the robots move because of algorithm.
+The game can be automatic, meaning the user chooses the level number and the robots move because of the algorithm we build.
 
 the game can be manual, meaning the user chooses the level number and the robots first loction and moves them by his choise using te mouse.
 On each fruit written his score.
@@ -19,7 +19,7 @@ you can enter your id and recive a table with your score in the data base. It's 
 
 In the window of the stage itself:
 
-On the top rigth corner shows the score, the remaining time to play, the level played, id of player and dt in the level.
+On the top right corner shows the score, the remaining time to play, the level played, id of player and dt in the level.
 
 on the lower corner shows the robots id, value, src, dest and speed.
 
@@ -39,6 +39,11 @@ The game include a server given to us by the professor teaching the course.
 ### The API for the interface game service given to us is:
 ![](https://i.imgur.com/r2j8obV.png)
 While cloning the project the service will be included.
+
+we export a JAR of the full game named : ex2.jar .
+
+we use 3 extra JAR that given us:
+java-json.jar | mysql-connector-java-5.1.47.jar | GameServer_v0.33.jar .
 
 ### Package gameClient:
 ### includes the following class:
