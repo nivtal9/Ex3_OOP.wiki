@@ -13,12 +13,20 @@ The game can be automatic, meaning the user chooses the level number and the rob
 the game can be manual, meaning the user chooses the level number and the robots first loction and moves them by his choise using te mouse.
 On each fruit written his score.
 
-On the top rigth corner shows the score, the remaining time to play and the level played.
+you can approach the kml folder and opan file that Show the runway in google earth.
+
+you can enter your id and recive a table with your score in the data base. It's relative to all the participants in the game.
+
+In the window of the stage itself:
+
+On the top rigth corner shows the score, the remaining time to play, the level played, id of player and dt in the level.
 
 on the lower corner shows the robots id, value, src, dest and speed.
 
+
+
 ### Here are some pictures:
-![](https://i.imgur.com/skGhaMk.png)
+![](https://i.imgur.com/vpNYXvY.png)
 ![](https://i.imgur.com/tps8RuP.png)
 ![](https://i.imgur.com/ycF2f52.png)
 ![](https://i.imgur.com/x2NsaY5.png)
