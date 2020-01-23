@@ -1,6 +1,6 @@
 ## Belong to package gameClient.
  
-### This class allows us read the information of a specific player played.by id user enters.Implements data_base_reader.
+### This class allows us read the information of a specific player played.by id user enters.
 
 ### private data types of the class are:
 * LinkedList<Integer> levellst.
