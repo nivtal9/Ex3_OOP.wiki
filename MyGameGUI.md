@@ -20,6 +20,8 @@ Extends JFrame. Implements ActionListener. Implements MouseListener. Implements 
 *  Robot choosenrobot : save the id of the robot in mouse click.
 *  boolean AutoMode=false :  for the thread.
 *  Game_Algo ga : for using algorithms.
+*  JButton HighScore : read the highscore and database with DB_Reader.
+*  JButton kml : Open the Folder where KML is on.
 
 ### function:
 * public static void main(String[] args) ~>Initialize new MyGameGUI() and set it to be visible.
