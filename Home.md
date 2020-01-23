@@ -47,7 +47,7 @@ java-json.jar | mysql-connector-java-5.1.47.jar | GameServer_v0.33.jar .
 
 ### Package gameClient:
 ### includes the following class:
-* [DB_Reader](https://github.com/nivtal9/Ex3_OOP/wiki/BD_Reader).Implementation of interface data_base_reader.
+* [DB_Reader](https://github.com/nivtal9/Ex3_OOP/wiki/BD_Reader)
 * [MyGameGUI](https://github.com/nivtal9/Ex3_OOP/wiki/MyGameGUI)
 * [KML_Logger](https://github.com/nivtal9/Ex3_OOP/wiki/KML_Logger)
 * SimpleGameClient (belongs to interface game service. given as an example to a automatic game)
